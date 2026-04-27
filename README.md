@@ -31,4 +31,6 @@ Sigue estos pasos para correr el proyecto localmente:
 3. **Iniciar modo desarrollo:**
     npm run dev
 
+Nota:Para éste proyecto se utilizó asistencia de IA para la generación de algunas funciones de utilidad, así como estilos en Tailwind y el pulido de funciones asíncronas.
+
    
